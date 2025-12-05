@@ -1,0 +1,25 @@
+body{
+text-align:center;
+font-size:50px;
+
+}
+
+
+.texto1{
+text-decoration-line:underline;
+}
+
+.texto2{
+text-decoration-line:line-through;
+}
+
+.texto3{
+text-decoration-line:underline overline;
+text-decoration-color:orange;
+}
+
+.texto4{
+text-decoration-line:underline;
+text-decoration-style: wavy;
+text-decoration-color: red;
+}
