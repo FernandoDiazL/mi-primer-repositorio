@@ -1,0 +1,37 @@
+/* Cajas de texto */
+.caja {
+  background-color: white;
+  border: 2px solid #007bff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  padding: 20px;
+  width: 30%;
+  color: #333;
+  font-size: 18px;
+  text-align: justify;
+}
+
+/* Estilos generales */
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: blue;
+  margin-top: 30px;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor:pointer;
+}
